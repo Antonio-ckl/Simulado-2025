@@ -16,7 +16,7 @@
                         
                         <div class="mb-3" style="margin: auto">
                             <label for="nome">Nome</label>
-                            <input type="string" class="form-control" id="nome" name="nome"
+                            <input type="text" class="form-control" id="nome" name="nome"
                             placeholder="insira o nome do Produto" wire:model.defer="nome">
                             @error('nome')
                             <span class="text-danger">{{ $message }}</span>
@@ -25,7 +25,7 @@
                         
                         <div class="mb-3" style="margin: auto">
                             <label for="descricao" >Descricao</label>
-                            <input type="string" class="form-control" id="descricao" name="descricao"
+                            <input type="text" class="form-control" id="descricao" name="descricao"
                             placeholder="insira a descricao " wire:model.defer="descricao">
                             @error('descricao')
                             <span class="text-danger">{{ $message }}</span>
@@ -34,7 +34,7 @@
                         
                         <div class="mb-3" style="margin: auto">
                             <label for="preco">Preço</label>
-                            <input type="string" min="1" class="form-control" id="preco" name="preco"
+                            <input type="decimal" min="1" class="form-control" id="preco" name="preco"
                             placeholder="insira o Preço" wire:model.defer="preco">
                             @error('preco')
                             <span class="text-danger">{{ $message }}</span>

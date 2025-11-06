@@ -17,7 +17,7 @@ class ProdutoCreate extends Component
     protected $rules = [
         'nome' => 'required|string|max:100',
         'descricao' => 'required|string|max:50',
-        'preco' => 'required|numeric|min:1',
+        'preco' => 'required|numeric|decimal:0,2|min:1',
         'estoque' => 'required|integer|min:0',
         'quantidade_minima' => 'required|integer|min:0',
     ];
